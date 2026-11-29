@@ -1,1 +1,6 @@
 .vs/
+*.obj
+*.idb
+*.pdb
+*.tlog
+*.exe
