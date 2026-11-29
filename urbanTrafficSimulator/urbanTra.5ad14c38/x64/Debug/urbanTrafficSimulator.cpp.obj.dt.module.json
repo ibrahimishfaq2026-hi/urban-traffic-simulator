@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "urbanTra.5ad14c38\\x64\\Debug\\urbanTrafficSimulator.obj",
+            "outputs": [
+                "urbanTra.5ad14c38\\x64\\Debug\\urbanTrafficSimulator.cpp.obj.dt.module.json",
+                "urbanTra.5ad14c38\\x64\\Debug\\urbanTrafficSimulator.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

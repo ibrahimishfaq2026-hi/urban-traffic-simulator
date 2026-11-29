@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="urbanTrafficSimulator.vcxproj" Id="5ad14c38-0125-4789-92d9-8a853c8c71f2" />
+</Solution>
